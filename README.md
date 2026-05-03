@@ -1,4 +1,4 @@
-# Project Portfolio (React SPA)
+# Portfolio Platform (React SPA)
 
 A simple single page app I built while learning React. It shows a list of
 projects, lets you search through them, and lets you add new ones with a form.
